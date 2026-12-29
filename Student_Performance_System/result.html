@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Insights | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+    <div class="dashboard-layout">
+
+        <aside class="sidebar">
+            <div class="logo">✦ Student Insights</div>
+
+            <p class="sidebar-label">MENU</p>
+
+            <a href="result.html" class="nav-item active">▦ Overview</a>
+            <a href="student.html" class="nav-item">＋ New Analysis</a>
+
+            <div class="sidebar-bottom">
+                <p>LEARN · ANALYSE · GROW</p>
+                <a href="index.html" class="nav-item">↪ Logout</a>
+            </div>
+        </aside>
+
+        <main class="dashboard-main">
+
+            <header class="dashboard-header">
+                <div>
+                    <p class="eyebrow">STUDENT PERFORMANCE</p>
+                    <h1>Your Dashboard</h1>
+                    <p class="description">A clearer picture of your academic journey.</p>
+                </div>
+                <div class="profile-icon">✦</div>
+            </header>
+
+            <section class="dashboard-welcome">
+                <div>
+                    <p>WELCOME BACK</p>
+                    <h2>Hello, <span id="resultName">Student</span>!</h2>
+                    <p>Your latest academic performance overview is ready.</p>
+                </div>
+                <span class="welcome-symbol">✧</span>
+            </section>
+
+            <section class="dashboard-stats">
+
+                <div class="dashboard-card">
+                    <p>Performance Score</p>
+                    <h2 id="resultScore">--</h2>
+                    <small>Overall estimate</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Previous Marks</p>
+                    <h2 id="resultMarks">--</h2>
+                    <small>Academic marks</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Attendance</p>
+                    <h2 id="resultAttendance">--</h2>
+                    <small>Attendance percentage</small>
+                </div>
+
+                <div class="dashboard-card">
+                    <p>Daily Study</p>
+                    <h2 id="resultHours">--</h2>
+                    <small>Hours per day</small>
+                </div>
+
+            </section>
+
+            <section class="dashboard-content">
+
+                <div class="dashboard-panel performance-panel">
+                    <p class="panel-label">PERFORMANCE OVERVIEW</p>
+                    <h2>Current Performance Estimate</h2>
+
+                    <div class="performance-result">
+                        <span class="level" id="resultLevel">Loading...</span>
+                        <p>Your estimated performance level based on the submitted details.</p>
+                    </div>
+
+                    <div class="chart-area">
+                        <div class="chart-heading">
+                            <h3>Academic Indicators</h3>
+                            <span>Percentage</span>
+                        </div>
+
+                        <div class="chart-row">
+                            <span>Previous Marks</span>
+                            <div class="chart-track">
+                                <div class="chart-fill" id="marksBar"></div>
+                            </div>
+                            <strong id="marksChartValue">--</strong>
+                        </div>
+
+                        <div class="chart-row">
+                            <span>Attendance</span>
+                            <div class="chart-track">
+                                <div class="chart-fill attendance-fill" id="attendanceBar"></div>
+                            </div>
+                            <strong id="attendanceChartValue">--</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="dashboard-panel suggestion-panel">
+                    <p class="panel-label">PERSONALISED GUIDANCE</p>
+                    <h2>Suggestions for Improvement</h2>
+
+                    <ul id="suggestionList"></ul>
+
+                    <p class="warning" id="resultWarning"></p>
+                    <p class="error" id="resultError"></p>
+                </div>
+
+            </section>
+
+            <footer class="dashboard-footer">
+                Student Insights · Understand your progress, improve your future.
+            </footer>
+
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+   <section class="dashboard-panel history-panel">
+    <h2>Recent Analysis History</h2>
+    <p>Your previously analysed student records.</p>
+
+    <div id="historyList">
+        <p>Loading analysis history...</p>
+    </div>
+</section> 
+</body>
+</html>
