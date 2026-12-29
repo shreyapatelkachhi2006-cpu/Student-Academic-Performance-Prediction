@@ -68,7 +68,7 @@ if (studentForm) {
         submitButton.textContent = "Analysing...";
 
         try {
-            const response = await fetch("http://127.0.0.1:5000/predict", {
+            const response = await fetch("https://student-academic-performance-prediction-m5k8.onrender.com/predict", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -176,7 +176,7 @@ if (document.getElementById("marksBar")) {
             saved.attendance + "%";
     }
 }
-fetch("http://127.0.0.1:5000/records")
+fetch("https://student-academic-performance-prediction-m5k8.onrender.com/records")
     .then(response => response.json())
     .then(records => {
         const historyList = document.getElementById("historyList");
